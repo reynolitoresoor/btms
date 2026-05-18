@@ -1,0 +1,39 @@
+<!-- ======= Sidebar ======= -->
+  <aside id="sidebar" class="sidebar">
+
+    <ul class="sidebar-nav" id="sidebar-nav">
+      <li class="nav-item">
+        <a href="/btcms/barangay-police/profile.php" class="d-flex flex-row gap-2 align-items-center text-light"><img width="60" height="60" src="<?php echo $userdata['profile'] ? $userdata['profile'] : '../images/profile.png'; ?>" alt="Profile" class="rounded-circle">
+            <span class="d-none d-md-block ps-2"><?php echo $userdata['last_name'].', '.$userdata['first_name']; ?></span></a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link " href="/btcms/barangay-police/dashboard.php">
+          <i class="bi bi-grid"></i>
+          <span>Dashboard</span>
+        </a>
+      </li><!-- End Dashboard Nav -->
+
+      <li class="nav-item">
+        <a class="nav-link collapsed" href="/btcms/barangay-police/incident-reports.php">
+          <i class="bi bi-pin-angle"></i>
+          <span>Incident Reports</span>
+        </a>
+      </li><!-- End Blank Page Nav -->
+
+      <!-- <li class="nav-item">
+        <a class="nav-link collapsed" href="/btcms/barangay-police/hearing-schedules.php">
+          <i class="bi bi-calendar"></i>
+          <span>Hearing Schedules</span>
+        </a>
+      </li> --><!-- End Blank Page Nav -->
+
+    </ul>
+    <ul class="sidebar-nav" id="sidebar-nav" style="position: absolute;bottom: 30px;">
+      <li class="nav-item">
+        <a href="/btcms/logout.php" class="nav-link"><i class="bi bi-person-lock"></i>Logout</a>
+      </li>
+    </ul>
+
+  </aside><!-- End Sidebar-->
+
+  <main id="main" class="main">

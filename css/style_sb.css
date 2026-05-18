@@ -1,0 +1,41 @@
+body {
+    background-color: #f8f9fa;
+}
+
+.sidebar {
+    background-color: #343a40;
+    color: #ffffff;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    border-right: 1px solid #525252;
+    height: 100vh;
+}
+
+.sidebar a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 8px 16px;
+    display: block;
+}
+
+.sidebar a:hover {
+    background-color: #495057;
+}
+
+.user-panel {
+    margin-bottom: 20px;
+    padding: 0 16px;
+}
+
+.user-panel h4 {
+    margin-bottom: 0;
+}
+
+.sidebar-menu {
+    list-style: none;
+    padding-left: 0;
+}
+
+.logout-btn {
+    margin-top: 20px;
+}

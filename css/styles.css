@@ -1,0 +1,174 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap');
+
+* {
+    font-family: 'Poppins', sans-serif;
+    color: #fdfdff;
+    /* background-color: rgb(52, 127, 196); */
+}
+
+body {
+    padding-top: 30px;
+}
+
+
+
+main {
+    padding: 20px;
+}
+
+
+
+.navbar.fixed-top {
+    background-color: #f8f9fa;
+}
+
+/* navbar design start */
+.navbar {
+    background-color: #f8f9fa;
+    /* Set your desired background color */
+}
+
+.navbar-brand {
+    color: #333;
+    /* Set your desired brand color */
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.navbar-nav .nav-item .nav-link {
+    color: #333;
+    /* Set your desired link color */
+}
+
+.navbar-nav .nav-item .nav-link:hover {
+    color: #555;
+    /* Set your desired link hover color */
+}
+
+    .navbar-toggler-icon {
+        display: inline-block;
+        width: 1.5em;
+        height: 1.5em;
+        vertical-align: middle;
+        content: "";
+        background: no-repeat center center;
+        background-size: 100% 100%;
+    }
+
+    .logo-brand {
+        font-weight: bold;
+        font-size: 1.5rem;
+        padding-left: 1.5rem;
+        display: inline-block;
+        padding-top: .3125rem ,;
+        padding-bottom: .3125rem;
+        margin-right: 1rem;
+        line-height: inherit;
+        white-space: nowrap;
+    }
+
+    .nav-link {
+        float: right;
+        display: block;
+        padding: .5rem 1rem;
+        font-size: 1.1rem;
+    }
+
+    .bg-light {
+        background-color: #C6C5B9 !important;
+    }
+
+    .navbar-toggler {
+        padding: .25rem .75rem;
+        font-size: 1.25rem;
+        line-height: 1;
+        background-color: transparent;
+        border: 1px solid transparent;
+        border-radius: .25rem;
+    }
+
+    .logo {
+        width: 50px;
+        height: auto;
+        padding-right: .60rem;
+    }
+
+
+/* home design start */
+#home {
+    margin: 20px auto;
+    padding: 40px 0;
+    background-color:#62929E;
+    box-shadow: 0 0 8px 0 rgba(0, 0, 0, 0.2);
+    /* Adding box shadow */
+}
+
+
+
+
+/* instruction design start */
+
+#instructions {
+    margin: 20px auto;
+    padding: 40px 0;
+    background-color: #393D3F;
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+}
+/* Style for the h1 */
+.inst_t {
+    margin-bottom: 30px;
+}
+/* Center align columns */
+.inst_c {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+/* Center align images */
+.inst_i {
+    max-width: 100%;
+    height: auto;
+    margin-top: 15px; /* Adjust margin for spacing */
+}
+.inst_p{
+    font-size: 1.5rem;
+}
+.inst_h{
+    margin-top: 30px;
+    font-weight: bold;
+}
+div .inst_r{
+padding-left: 17rem;
+}
+
+
+/* about us design start */
+#about {
+    border: 2px solid #ccc;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 20px auto;
+    max-width: 100%;
+    background-color: #62929E;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+    /* Adding box shadow */
+}
+
+/* Style for the h1 */
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.about_c {
+    font-size: 1rem;
+    text-align: center;
+}
+/* footer design start */
+footer {
+    background-color:#393D3F ;
+    padding: 20px;
+    text-align: center;
+}

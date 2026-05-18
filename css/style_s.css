@@ -1,0 +1,67 @@
+body {
+    background-color: #f8f9fa;
+  }
+  .form-container {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin-top: 50px;
+  }
+  .error-message {
+    color: #dc3545;
+    font-size: 0.9em;
+    display: none;
+  }
+  footer {
+    background-color:#393D3F ;
+    padding: 20px;
+    text-align: center;
+}
+  .navbar-toggler-icon {
+    display: inline-block;
+    width: 1.5em;
+    height: 1.5em;
+    vertical-align: middle;
+    content: "";
+    background: no-repeat center center;
+    background-size: 100% 100%;
+}
+
+.logo-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+    padding-left: 1.5rem;
+    display: inline-block;
+    padding-top: .3125rem;
+    padding-bottom: .3125rem;
+    margin-right: 1rem;
+    line-height: inherit;
+    white-space: nowrap;
+}
+
+.nav-link {
+    float: right;
+    display: block;
+    padding: .5rem 1rem;
+    font-size: 1.1rem;
+}
+
+.bg-light {
+    background-color: #C6C5B9 !important;
+}
+
+.navbar-toggler {
+    padding: .25rem .75rem;
+    font-size: 1.25rem;
+    line-height: 1;
+    background-color: transparent;
+    border: 1px solid transparent;
+    border-radius: .25rem;
+}
+
+.logo {
+    width: 50px;
+    height: auto;
+    padding-right: .60rem;
+}
